@@ -44,13 +44,6 @@ Currently, We have 2 Developers and 1 Tester, Which is:
 @DimdumXD - Co-Owner, Developer, Tester  
 @ener1337 - Tester
 
-## ❓️ Other
-- Empty..
-## 🔑 Version  
-Released version: 1.1.5
-Main branch: 1.1.5
-Dev branch: 1.1.5
-
 ## 🆔 All sol's rng bot channels and bots  
 | Name | Accessibility | Type | Link |
 | :--- | :---: | :---: | ----: |
