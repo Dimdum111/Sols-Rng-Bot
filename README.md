@@ -5,7 +5,7 @@ And was written using **Telebot** library.
 
 ## Functionality
 ### 🎲 Roll  
-You can press "**Roll**" Button and get 1 of 150+ **unique auras!!** the rarest is 1 in **3,000,000,000+**  
+You can press "**Roll**" Button and get 1 of 200+ **unique auras!!** the rarest is 1 in **3,000,000,000+**  
 It uses **Sol's RNG** luck formula, and we try to get it as accurate as possible. 
 ### ⚙️🎲 Auto Roll
 **Auto Roll** is a function that unlocks if a player has more that 10000 **Rolls**.  
