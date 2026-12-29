@@ -39,8 +39,8 @@ In this tab you can craft **Potions** that you can use to **Increase your luck**
 in order to craft the **Potions** You need to get **Exact or more** amount of auras or items your selected potion needs, like in **Workshop**.  
 
 We currently have 2 types of potions:
-**Timed potions** - Boost your luck for an amount of time (e.g: Lucky potion)
-**One-Shot Potions** - Boost your luck for amount of rolls depending on a potion (e.g: Heavenly potion)
+**Timed potions** - Boost your luck for an amount of time (e.g: Lucky potion)  
+**One-Shot Potions** - Boost your luck for amount of rolls depending on a potion (e.g: Heavenly potion)  
 ## 🎒 Inventory  
 In the **Inventory** You can find your **crafted gears, or potions** and equip or use them.
 ## ⚙️ Settings 
@@ -50,8 +50,8 @@ You can tweak the **Settings** However you like, you can change settings, like: 
 Currently, We have 2 Developers and 2 Testers, Which is:  
 **@underrosta** - Owner, Developer  
 **@DimdumXD** - Co-Owner, Developer, Tester  
-**@ener1337** - Tester
-**@tapofku** - Tester
+**@ener1337** - Tester  
+**@tapofku** - Tester  
 
 ## 🆔 All sol's rng bot channels and bots  
 | Name | Accessibility | Type | Link |
