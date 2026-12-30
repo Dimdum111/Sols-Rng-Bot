@@ -68,5 +68,6 @@ Currently, We have 2 Developers and 2 Testers, Which is:
 - [ ] Code system
 - [ ] Ban system
 - [ ] Auto collect lucky potions when autorolling
+- [ ] Inbox
 
 -Dimdum111
