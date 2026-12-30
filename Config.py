@@ -906,7 +906,7 @@ credits_text = """
 
 --= 🧪 Testers =--
 
-🧪 @DukeDvdforeverEm - Tester
+🧪 @tapofku - Tester
 🧪 ener - Tester
 
 ━━━━━━━━━━━━━━━━━━━━━━━━
