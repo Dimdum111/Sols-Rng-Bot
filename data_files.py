@@ -5,6 +5,21 @@ from datetime import datetime
 # Загрузка данных биома
 
 BIOME_FILE = "biome_data.json"
+INBOX_FILE = "inbox_data.json"
+
+def load_inbox_data():
+    if os.path.exists(INBOX_FILE):
+        try:
+            with open(INBOX_FILE, "r", encoding="utf-8") as f:
+                inbox_data = json.load(f)
+                return inbox_data
+        except Exception as e:
+            print(f"[⚠️]: Error loading inbox data: {e}")
+    
+    return {}
+
+def save_inbox_data():
+    pass #??? aaa
 
 def load_biome_data():
 
@@ -31,3 +46,4 @@ def save_biome_data():
         json.dump(biome_data_to_save, f, ensure_ascii=False)
         
 BIOME_DATA = load_biome_data()
+INBOX_DATA = load_inbox_data()

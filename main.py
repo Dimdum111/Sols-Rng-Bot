@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from Config import auras, limbo_auras, BIOMES, GLOBAL_THRESHOLD, aura_gif_map, event_gif_map, start_msg, user_help_text, admin_help_text, changelogs_text, items, CRAFT_RECIPES, WORKSHOP_ITEMS, WORKSHOP_TOOLS, BIOME_RANDOMIZER_CHANCES, credits_text, tester_help_text, CyberspaceMsg
 from rng import get_biome_multiplier, roll_aura
 from data_files import BIOME_DATA, save_biome_data
+import inbox
 from telegram import TOKEN, bot
 
 LOG_BOT_TOKEN = os.environ["LOG_BOT_TOKEN"]  # Токен бота Логера.
@@ -839,6 +840,7 @@ def main_menu(user_id=None):  # Добавь user_id, если его нет, и
     markup.row(types.KeyboardButton("🛠️ Workshop"), types.KeyboardButton("🎒 Inventory"))
     markup.row(types.KeyboardButton("🧪 Potions"))
     markup.row(types.KeyboardButton("⚙️ Settings"), types.KeyboardButton("📜 Credits"))
+    markup.row(types.KeyboardButton("📩 Inbox"))
 
     # --- ИЗМЕНЕННАЯ ЛОГИКА КНОПОК ---
     if user_id:  # Проверяем, что user_id вообще есть
