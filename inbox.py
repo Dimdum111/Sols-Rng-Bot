@@ -1,4 +1,4 @@
-from telegram import TOKEN, bot
+from telegram import bot
 from data_files import INBOX_DATA
 from telebot import types
 

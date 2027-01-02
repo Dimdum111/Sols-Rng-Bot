@@ -19,6 +19,13 @@ from data_files import BIOME_DATA, save_biome_data
 import inbox
 from telegram import TOKEN, bot
 
+from inbox import get_admin_messages
+from data_files import save_inbox_data
+
+save_inbox_data()
+get_admin_messages()
+
+
 LOG_BOT_TOKEN = os.environ["LOG_BOT_TOKEN"]  # Токен бота Логера.
 TESTERS_BOT_TOKEN = os.environ["TESTERS_BOT_TOKEN"]
 

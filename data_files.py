@@ -19,7 +19,8 @@ def load_inbox_data():
     return {}
 
 def save_inbox_data():
-    pass #??? aaa
+    with open(INBOX_FILE, "w", encoding="utf-8") as f:
+        json.dump(INBOX_DATA, f, ensure_ascii=False)
 
 def load_biome_data():
 
